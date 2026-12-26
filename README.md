@@ -1,13 +1,15 @@
-# 2027 Cloud Computing & Blockchain Journey
+# cloud-chain-lab
 
-My 4-month intensive sprint (Jan–Apr 2027) from ground zero to job-ready, followed by on-the-job mastery (Months 5–12).
+Hands-on engineering repository exploring **Python backend services, cloud infrastructure (Docker, AWS, CI/CD), and blockchain verification (Solidity, Web3.py)**.
 
-## Structure
-- `day00_setup/` — Environment verification (`hello.py`)
-- `month01_foundations/` — Linux, Git, HTTP, Python core, PostgreSQL, `pytest`, Mini-Project #1
-- `month02_cloud/` — FastAPI, JWT Auth, Docker, AWS (IAM, S3, EC2/ECS, RDS, VPC), GitHub Actions
-- `month03_blockchain/` — Hashing, toy blockchain, Solidity (`DocumentRegistry.sol`), `web3.py`, Flagship **Verifiable Document Vault**
-- `month04_interviews/` — DSA notes, CS core, mock interview prep
+## Architecture & Modules
+- `day00_setup/` — Environment verification script (`hello.py`)
+- `month01_foundations/` — Linux, Git, HTTP, Python core, PostgreSQL, and `pytest`
+- `month02_cloud/` — FastAPI REST services, Docker & Compose, AWS (IAM, S3, RDS, EC2/ECS), GitHub Actions
+- `month03_blockchain/` — Hashing/consensus prototype, Solidity smart contracts, `web3.py` bridge, and **Verifiable Document Vault**
+- `month04_interviews/` — DSA implementations in Python, CS core notes, and system design drafts
 
-## Core Language
-- **Python** (+ **SQL**, and **Solidity** in Month 3)
+## Core Stack
+- **Languages:** Python, SQL, Solidity
+- **Cloud & DevOps:** Docker, AWS, GitHub Actions
+- **Data & Web3:** PostgreSQL, FastAPI, `web3.py`, Foundry/Hardhat (Sepolia testnet)
